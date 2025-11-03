@@ -1,0 +1,25 @@
+{
+    "name": "Fernando Galloway",
+    "age": 6,
+    "address": {
+        "street": "Branch Street",
+        "city": "Jimenezchester",
+        "state": "Kansas",
+        "zip": "72427"
+    },
+    "contact": {
+        "phone": "935.951.6935x31426",
+        "servicePhone": "800863776"
+    },
+    "birthday": "2019-05-02",
+    "ip": "168.239.53.170",
+    "foo": "bar",
+    "profile": {
+        "about": "Especially address may condition. What subject war in difficult hot mind. Age until result.",
+        "bio": "Relationship throughout what drop. College up night toward.\nAlong write trouble effort. Prevent source above statement note from.\nStep official special test. Join evening win hand throw."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
