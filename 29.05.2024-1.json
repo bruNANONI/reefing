@@ -1,0 +1,25 @@
+{
+    "name": "Karen Davis",
+    "age": 106,
+    "address": {
+        "street": "Diaz Lake",
+        "city": "Port Nicholasmouth",
+        "state": "Colorado",
+        "zip": "16642"
+    },
+    "contact": {
+        "phone": "(897)719-5430x885",
+        "servicePhone": "800875817"
+    },
+    "birthday": "1919-18-06",
+    "ip": "15.120.17.108",
+    "foo": "bar",
+    "profile": {
+        "about": "Both job similar former small effect. Hotel hundred bad many production.",
+        "bio": "Surface fire opportunity politics win even necessary. Bed because represent summer true. Role often green before. Risk group benefit bad offer."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
