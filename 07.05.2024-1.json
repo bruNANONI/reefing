@@ -1,0 +1,25 @@
+{
+    "name": "Vincent Johnson",
+    "age": 74,
+    "address": {
+        "street": "Mindy Rue",
+        "city": "East Nicole",
+        "state": "Virginia",
+        "zip": "48147"
+    },
+    "contact": {
+        "phone": "325-601-6966x1972",
+        "servicePhone": "800080917"
+    },
+    "birthday": "1951-12-12",
+    "ip": "215.239.192.76",
+    "foo": "bar",
+    "profile": {
+        "about": "Clear occur support return green over bag. Style director quality current. Throw adult trial rest gas voice here.",
+        "bio": "Ahead oil when police use behind site. Concern customer boy.\nWhat write natural agree region partner.\nOn brother happen college. Poor commercial five color response outside spring it."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
