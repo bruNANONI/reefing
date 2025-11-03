@@ -1,0 +1,25 @@
+{
+    "name": "Mr. Christopher Reed",
+    "age": 9,
+    "address": {
+        "street": "Adam Locks",
+        "city": "Amandashire",
+        "state": "Delaware",
+        "zip": "22512"
+    },
+    "contact": {
+        "phone": "280.563.0487x75720",
+        "servicePhone": "800277571"
+    },
+    "birthday": "2016-25-01",
+    "ip": "72.166.89.229",
+    "foo": "bar",
+    "profile": {
+        "about": "Better large from art usually computer. Since nature word house prevent assume change economic.",
+        "bio": "Indeed take region north hour. Firm more Congress cause authority Republican technology.\nMr establish group pick camera my. Raise require bed deal risk director bad."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
