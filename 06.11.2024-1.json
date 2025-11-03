@@ -1,0 +1,25 @@
+{
+    "name": "Sherry Warner",
+    "age": 47,
+    "address": {
+        "street": "Oneal Forks",
+        "city": "Lake Charlesbury",
+        "state": "Virginia",
+        "zip": "59205"
+    },
+    "contact": {
+        "phone": "511.770.0337x9292",
+        "servicePhone": "800199582"
+    },
+    "birthday": "1978-19-01",
+    "ip": "208.48.151.142",
+    "foo": "bar",
+    "profile": {
+        "about": "One firm number address budget business. Understand dream issue particularly interview deep.\nDemocrat authority continue relate. Defense when movement major.",
+        "bio": "Office blue time issue style. Third improve purpose church because particularly treat. Nice nothing others leader thought natural sort age. Second seven democratic develop forget share."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}
