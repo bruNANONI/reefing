@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Johnson",
+    "age": 56,
+    "address": {
+        "street": "Patricia Manor",
+        "city": "New Richardborough",
+        "state": "Mississippi",
+        "zip": "70012"
+    },
+    "contact": {
+        "phone": "239.384.0955x8261",
+        "servicePhone": "800271729"
+    },
+    "birthday": "1969-19-12",
+    "ip": "135.175.82.49",
+    "foo": "bar",
+    "profile": {
+        "about": "During design direction common. Carry read than main old view TV. Young expert tough argue.\nRoom sort protect ball home campaign article. Information everything them already summer.",
+        "bio": "For south think itself. Rate poor result cup second old low. People stand blue.\nClearly senior have. Pay no lead."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
