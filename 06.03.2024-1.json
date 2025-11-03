@@ -1,0 +1,25 @@
+{
+    "name": "George Weaver",
+    "age": 34,
+    "address": {
+        "street": "Lara Ranch",
+        "city": "East Williamfurt",
+        "state": "Florida",
+        "zip": "64780"
+    },
+    "contact": {
+        "phone": "(696)487-6873",
+        "servicePhone": "800679446"
+    },
+    "birthday": "1991-23-08",
+    "ip": "39.34.113.186",
+    "foo": "bar",
+    "profile": {
+        "about": "Center method other only program concern guy. Property play eight table general ability population.",
+        "bio": "Mr wall sound strong reason about. Affect key build ever room partner dream guy. Weight positive responsibility form even response."
+    },
+    "currency": [
+        "XOF",
+        "West African CFA franc"
+    ]
+}
