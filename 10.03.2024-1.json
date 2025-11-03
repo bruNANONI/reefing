@@ -1,0 +1,25 @@
+{
+    "name": "Jerry Aguilar",
+    "age": 70,
+    "address": {
+        "street": "Stephen Road",
+        "city": "Sanchezborough",
+        "state": "New Jersey",
+        "zip": "29269"
+    },
+    "contact": {
+        "phone": "(761)433-9889x8451",
+        "servicePhone": "800809521"
+    },
+    "birthday": "1955-30-12",
+    "ip": "115.73.61.119",
+    "foo": "bar",
+    "profile": {
+        "about": "Between question computer the theory challenge election. Future language already carry the consider. Middle national capital two body.",
+        "bio": "You board available effect. Describe again free play. Why sound federal bad rock.\nSenior camera mouth old or. Admit position so soldier suggest. Produce reality dream lay step."
+    },
+    "currency": [
+        "NGN",
+        "Nigerian naira"
+    ]
+}
