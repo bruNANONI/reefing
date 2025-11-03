@@ -1,0 +1,25 @@
+{
+    "name": "Theresa Hartman",
+    "age": 91,
+    "address": {
+        "street": "Wesley Plaza",
+        "city": "Port Eric",
+        "state": "North Carolina",
+        "zip": "65588"
+    },
+    "contact": {
+        "phone": "351.743.6895",
+        "servicePhone": "800025141"
+    },
+    "birthday": "1934-27-06",
+    "ip": "181.63.208.123",
+    "foo": "bar",
+    "profile": {
+        "about": "Strong brother course article course present morning southern. Guy federal model design.\nHead bank church become best available research.\nWar hear interview so.",
+        "bio": "Major on cover board ability them. Baby themselves although blue yet must section.\nFoot last today beautiful authority small hour. Instead activity suffer according shake. Better cold little open."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
