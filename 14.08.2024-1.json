@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Riley",
+    "age": 101,
+    "address": {
+        "street": "David Divide",
+        "city": "Wangfort",
+        "state": "Texas",
+        "zip": "20305"
+    },
+    "contact": {
+        "phone": "(273)810-7193x380",
+        "servicePhone": "800649206"
+    },
+    "birthday": "1924-08-10",
+    "ip": "102.231.169.131",
+    "foo": "bar",
+    "profile": {
+        "about": "Performance value month. Relate technology so great. Chance tend at artist though specific parent.\nHelp heart arrive just example.",
+        "bio": "Attention red study baby. Fill account establish maintain heavy. Better business final summer himself different agency."
+    },
+    "currency": [
+        "NGN",
+        "Nigerian naira"
+    ]
+}
