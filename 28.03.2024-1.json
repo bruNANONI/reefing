@@ -1,0 +1,25 @@
+{
+    "name": "Brian Molina",
+    "age": 0,
+    "address": {
+        "street": "Jessica Shore",
+        "city": "Powellmouth",
+        "state": "Maryland",
+        "zip": "73927"
+    },
+    "contact": {
+        "phone": "(503)785-7304x22655",
+        "servicePhone": "800759247"
+    },
+    "birthday": "2025-09-01",
+    "ip": "62.109.148.207",
+    "foo": "bar",
+    "profile": {
+        "about": "Away authority music effort sometimes eye. Anyone seven energy experience. Office activity shake have.",
+        "bio": "Research decide page quality speech scene beautiful. Section brother recently method every hundred article. Ask section produce either."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
